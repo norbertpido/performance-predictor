@@ -1,0 +1,11 @@
+student_id,age,gender,parental_education,study_hours,attendance,final_grade
+S001,17,Male,Bachelor,3,85,B
+S002,18,Female,Secondary,5,92,A
+S003,17,Female,Primary,2,70,C
+S004,19,Male,Diploma,1,55,D
+S005,18,Male,Bachelor,4,95,A
+S006,17,Female,Secondary,4,88,B
+S007,18,Male,Primary,2,60,C
+S008,19,Male,Diploma,1,55,D
+S009,17,Female,Bachelor,3,90,A
+S010,18,Male,Secondary,5,96,A
